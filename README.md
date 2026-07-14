@@ -37,4 +37,5 @@ www.linkedin.com/in/deepak-kumar-350b43321
 1. Clone the repository
 
 ```bash
-git clone DeepakCoder001/Weather-App-JavaScript 
+git clone
+(https://github.com/DeepakCoder001/Weather-App-JavaScript.git)
